@@ -7,10 +7,11 @@ author_profile: true
 
 ## Not Just Talk: Crypto Activity, Equity Repricing, and Macro-Financial Transmission
 
-<p class="paper-byline">Geyue (Grace) Sun &nbsp;·&nbsp; October 2026 &nbsp;·&nbsp; Advisor: <a href="https://tomas-williams.com/">Prof. Tomas Williams</a></p>
+<p class="paper-byline">Geyue (Grace) Sun &nbsp;·&nbsp; December 2026 &nbsp;·&nbsp; Advisor: <a href="https://tomas-williams.com/">Prof. Tomas Williams</a></p>
 
 <a class="btn btn--info" href="/files/JMP_Geyue.pdf"><i class="fas fa-file-pdf"></i> Paper (PDF)</a>
 <a class="btn btn--inverse" href="/files/JMP_Slides.pdf"><i class="fas fa-chalkboard"></i> Slides (PDF)</a>
+<a class="btn btn--inverse" href="/files/JMP_Supplement.pdf"><i class="fas fa-file-alt"></i> Supplement (PDF)</a>
 
 ### Abstract
 
