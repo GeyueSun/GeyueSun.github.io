@@ -33,6 +33,7 @@ Aggregate spillovers from crypto prices to U.S. equities appear muted. Using lar
 - **Data contribution.** Uses large language models to classify every 10-K, 8-K and 20-F filed by 6,551 U.S. domestic and foreign private issuers (2015–2025), separating firms that merely *talk* about crypto from those with their own activity, and own activity from *core*, price-linked activity (treasury holdings, mining, trading, custody, stablecoin provision). Each statement is dated by its public filing time, yielding 7.05 million firm-days of daily indicators; a firm–bank network is built from the same filings.
 - **Repricing.** Markets reprice activity, not talk: a 10 percent rise in Bitcoin is associated with an additional stock return of 0.45 pp for firms with any crypto disclosure, 0.85 pp for firms with their own activity, and 1.28 pp for firms with core activity, while mention-only firms are not repriced. Holders and smaller firms are most sensitive, and operating income and book equity move with Bitcoin.
 - **Spillovers.** Bitcoin shocks spill over to unexposed industry peers — positively in business services, where investors infer exposure from peers, and negatively in banking, where the spillover runs through deposits: after FTX collapsed, the four crypto-deposit banks lost deposits equal to 8.3 percent of their assets, which moved to fintech and payments banks, online banks and consumer lenders.
+- **Stablecoins.** Stablecoin activity of U.S. listed firms is mostly reserve holding and service provision rather than payment settlement.
 
 ### Keywords
 
