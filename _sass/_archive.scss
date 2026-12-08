@@ -294,8 +294,17 @@
 }
 
 /* Job market paper figures */
-.jmp-figure {
-  > a { width: 100%; }
-  img { margin-bottom: 0.4em; border: 1px solid $lighter-gray; }
-  figcaption { width: 100%; }
+.jmp-fig-row {
+  display: flex;
+  gap: 1em;
+  align-items: flex-start;
+  margin: 1.5em 0;
+
+  figure { display: block; margin: 0; min-width: 0; }
+  img { width: 100%; margin-bottom: 0.3em; border: 1px solid $lighter-gray; }
+
+  @media (max-width: 600px) {
+    flex-direction: column;
+    figure { width: 100%; flex: none !important; }
+  }
 }
