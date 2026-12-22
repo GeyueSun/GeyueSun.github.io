@@ -14,6 +14,9 @@ main:
 
   - title: "Research Experiences"
     url: /talks/
+  - title: "Database"
+    url: /data/
+
 
   - title: "Publications and Talks"
     url: /publications/
